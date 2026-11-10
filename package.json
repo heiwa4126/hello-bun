@@ -47,17 +47,15 @@
 		"prepack": "bun run check && clean-publish-scripts -c",
 		"postpack": "clean-publish-scripts -r",
 		"binary": "rm -rf ./build && bun build --compile --minify --sourcemap --target bun-linux-x64 ./src/cli.ts --outfile build/hello-bun && bun build --compile --minify --sourcemap --target bun-windows-x64 ./src/cli.ts --outfile build/hello-bun.exe",
-		"format": "oxfmt",
-		"lint": "oxlint",
-		"lint-tsc": "tsc --noEmit",
-		"check": "oxfmt && oxlint --fix && bun run --check"
+		"format": "bun fmt",
+		"lint": "bun check --no-script",
+		"check": "bun fmt && bun check --no-script",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
 		"@heiwa4126/clean-publish-scripts": "^0.0.6",
 		"@heiwa4126/hello-bun": "link:.",
 		"@types/bun": "latest",
-		"oxfmt": "^0.72.0",
-		"oxlint": "^1.87.0",
 		"typescript": "^7.0.2"
 	},
 	"engines": {
