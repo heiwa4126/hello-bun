@@ -50,7 +50,7 @@ bun run binary
 
 ## CommonJS
 
-いまのところ bun には CommonJS へのトランスパイルが無い。
+いまのところ bun には CommonJS へのトランスパイルが無い。(あるらしいのであとで試す)
 あとで tsc(typescript)でやるように追加する。
 
 ## シングルバイナリ
@@ -69,3 +69,7 @@ v5 にもどすのはイヤだったので、
 - dts は`tsc --emitDeclarationOnly`で作る
 
 ように`bun run build`を改造しました。
+
+## formatter/linter
+
+oxc をやめて bun 内蔵のにした。
