@@ -13,7 +13,7 @@
     },
   },
   "packages": {
-    "@heiwa4126/clean-publish-scripts": ["@heiwa4126/clean-publish-scripts@0.0.6", "", { "bin": { "clean-publish-scripts": "dist/cli.js" } }, "sha512-nss4hmXYEvtVbcQuo45USfeEu9LjiQZFe+dJVMQYokIWVBYIliYHuehAVHFHJlS5ey6PY1LNpFa9ozSn/uUKCw=="],
+    "@heiwa4126/clean-publish-scripts": ["@heiwa4126/clean-publish-scripts@0.0.6", "", { "hasInstallScript": true, "bin": { "clean-publish-scripts": "dist/cli.js" } }, "sha512-nss4hmXYEvtVbcQuo45USfeEu9LjiQZFe+dJVMQYokIWVBYIliYHuehAVHFHJlS5ey6PY1LNpFa9ozSn/uUKCw=="],
 
     "@heiwa4126/hello-bun": ["@heiwa4126/hello-bun@link:.", { "hasInstallScript": true, "bin": { "hello-bun": "./dist/esm/cli.js" } }],
 
